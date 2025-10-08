@@ -1,0 +1,45 @@
+# --- Unity ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild*/
+[Bb]uilds*/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+Packages/manifest.json.lock
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+.vscode/
+.idea/
+*.DotSettings.user
+
+# JetBrains Rider plugin noise
+Assets/Plugins/Editor/JetBrains*/*
+
+# Collab and cloud
+.collabignore
+Assets/StreamingAssets/aa.meta
+
+# Crash / profiler
+*.stacktrace
+*.dmp
+
+# Addressables cache
+Library/com.unity.addressables/
+
+# PlasticSCM
+PlasticSCM/
+
+# OS junk
+.DS_Store
+Thumbs.db
